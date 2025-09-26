@@ -1,0 +1,42 @@
+.gradient-cursor-wrapper {
+  position: relative;
+  height: 100vh;
+}
+
+.gradient-circle {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  mix-blend-mode: difference;
+  pointer-events: none;
+  transition:
+    height 0.3s ease-out,
+    width 0.3s ease-out,
+    filter 0.3s ease-out;
+
+  &.active {
+    filter: blur(20px);
+  }
+
+  &:not(.active) {
+    filter: blur(2px);
+  }
+
+  &.circle-1 {
+    background-color: #c32d27;
+    transition: transform 0.045s linear;
+  }
+  &.circle-2 {
+    background-color: #f5c63f;
+    transition: transform 0.03s linear;
+  }
+  &.circle-3 {
+    background-color: #457ec4;
+    transition: transform 0.015s linear;
+  }
+  &.circle-4 {
+    background-color: #356fdb;
+    transition: transform 0.005s linear;
+  }
+}

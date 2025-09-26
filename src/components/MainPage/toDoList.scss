@@ -1,0 +1,125 @@
+.faq-container {
+  padding: 40px 20px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    gap: 5rem;
+    padding: 60px 40px !important;
+  }
+}
+
+.faq-left {
+  flex: 1;
+  margin-bottom: 2rem;
+  text-align: center;
+
+  h2 {
+    font-size: 2rem;
+    font-weight: 100;
+    color: #111;
+
+    @media (min-width: 768px) {
+      font-size: 3rem;
+      text-align: left;
+    }
+  }
+}
+
+.faq-right {
+  flex: 2;
+}
+
+.faq-item {
+  margin-bottom: 1.5rem;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: none;
+  width: 100%;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #111;
+  cursor: pointer;
+  padding: 0;
+  gap: 1rem; // <-- this adds space between text and icon
+
+  @media (min-width: 768px) {
+    font-size: 1.5rem;
+  }
+}
+
+.faq-answer {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.6;
+  text-transform: capitalize;
+
+  @media (min-width: 768px) {
+    font-size: 1rem;
+  }
+}
+
+.faq-divider {
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 1.5rem;
+}
+
+/* Custom Plus/Minus icon */
+.custom-icon {
+  width: 40px;
+  height: 40px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  span {
+    position: absolute;
+    background-color: #111;
+    border-radius: 1px;
+    @media (min-width: 768px) {
+    font-size: 1rem;
+    text-align: left;
+  }
+  }
+
+  .horizontal {
+    width: 30px;
+    height: 1px;
+  }
+
+  .vertical {
+    width: 1px;
+    height: 30px;
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+  .faq-container {
+    padding: 20px;
+  }
+
+  .faq-left {
+    margin-bottom: 1rem;
+  }
+
+  .faq-question {
+    font-size: 1rem;
+    text-align: left;
+  }
+
+  .faq-answer {
+    font-size: 0.9rem;
+  }
+  
+}

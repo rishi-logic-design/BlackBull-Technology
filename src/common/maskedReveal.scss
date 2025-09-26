@@ -1,0 +1,28 @@
+.masked-reveal-wrapper {
+  position: relative;
+  display: inline-block;
+  cursor: none;
+}
+
+.masked-reveal-cursor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100px;
+  height: 100px;
+  background: black;
+  border-radius: 50%;
+  pointer-events: none;
+  mix-blend-mode: difference;
+  z-index: 2;
+  transition: opacity 0.3s ease;
+}
+
+.masked-reveal-text {
+  font-size: 4rem;
+  font-weight: bold;
+  position: relative;
+  z-index: 3;
+  color: rgb(0, 0, 0);
+  mix-blend-mode: difference;
+}

@@ -1,0 +1,21 @@
+.magnetic-button {
+  position: relative;
+  padding: 12px 28px;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+  transition: background 0.3s ease;
+  will-change: transform;
+  text-transform: capitalize;
+  font-weight: 400;
+}
+
+@media screen and (max-width: 768px) {
+  .magnetic-button {
+    font-size: 18px;
+    padding: 0;
+  }
+  
+}

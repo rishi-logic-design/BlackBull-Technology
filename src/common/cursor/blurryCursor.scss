@@ -1,0 +1,26 @@
+.blurry-cursor-wrapper {
+  position: relative;
+  height: 100vh;
+}
+
+.blurry-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  mix-blend-mode: difference;
+  pointer-events: none;
+  background-color: #BCE4F2;
+  transition: 
+    height 0.3s ease-out,
+    width 0.3s ease-out,
+    filter 0.3s ease-out;
+
+  &.active {
+    filter: blur(30px);
+  }
+
+  &:not(.active) {
+    filter: blur(0px);
+  }
+}

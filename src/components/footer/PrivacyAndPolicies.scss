@@ -1,0 +1,38 @@
+.privacy {
+  background-color: #f4f5f7;
+  color: #111;
+  margin-top: 8rem;
+  &__container {
+    margin-left: 2%;
+  }
+
+  &__title {
+    font-size: 5rem;
+    font-weight: 200;
+    margin-bottom: 1rem;
+  }
+
+  &__intro {
+    font-size: 0.875rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    margin-top: 4rem;
+  }
+
+  &__section {
+    margin-bottom: 2.5rem;
+  }
+
+  &__heading {
+    font-size: 1.7rem;
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+  }
+
+  &__text {
+    max-width: 1500px;
+    font-size: 0.875rem;
+    line-height: 1.8;
+    color: #333;
+  }
+}

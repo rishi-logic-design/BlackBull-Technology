@@ -1,0 +1,135 @@
+.process {
+  height: auto;
+  width: 100vw;
+  background: black;
+  color: white;
+  padding: 100px 80px;
+  position: relative;
+
+  .container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .process-heading {
+    font-size: 100px;
+    font-weight: 300;
+    position: absolute;
+    top: 10%;
+    z-index: 10;
+    color: white;
+    mix-blend-mode: difference;
+  }
+
+  .step-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 200px;
+    position: relative;
+    gap: 3rem;
+
+    .img-wrap {
+      flex: 1;
+      max-width: 600px;
+      margin-left: 20%;
+      position: relative;
+      z-index: 1;
+
+      img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        box-shadow: 0px 20px 60px rgba(0, 0, 0, 0.5);
+        will-change: transform;
+      }
+    }
+
+    .text-wrap {
+      flex: 1;
+      padding-left: 10px;
+      padding-top: 800px;
+      z-index: 2;
+
+      h3 {
+        font-size: 30px;
+        font-weight: 500;
+        margin-bottom: 12px;
+      }
+
+      p {
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 1.7;
+        max-width: 90%;
+        margin: 0 auto;
+      }
+    }
+  }
+}
+
+/* -------------------- Responsive -------------------- */
+
+@media screen and (max-width: 1024px) {
+  .process {
+    padding: 80px 40px;
+
+    .process-heading {
+      font-size: 70px;
+    }
+
+    .step-wrapper {
+      flex-direction: column;
+      margin-top: 30px;
+      gap: 2rem;
+
+      .img-wrap {
+        margin-left: 0;
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .text-wrap {
+        padding-top: 0;
+        padding-left: 0;
+        text-align: center;
+        margin-top: 80px;
+
+        h3 {
+          font-size: 24px;
+        }
+
+        p {
+          font-size: 15px;
+          max-width: 100%;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .process {
+    padding: 60px 20px;
+
+    .process-heading {
+      font-size: 50px;
+      top: 5%;
+    }
+
+    .step-wrapper {
+      margin-top: 80px;
+
+      .text-wrap {
+        h3 {
+          font-size: 20px;
+        }
+
+        p {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}
